@@ -1,0 +1,72 @@
+# Build artifacts
+lifecrm
+test_lifecrm
+*.o
+*.d
+
+# Database files (runtime and test)
+*.db
+*.db-wal
+*.db-shm
+
+# Example executables (built from examples/)
+ratelimit_example
+ssl_example
+test_htmx_bug
+
+# Editor/IDE
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temp/log files
+*.tmp
+*.log
+
+# Cookie files from tests
+/tmp/cookies.txt
+
+# Development/analysis scripts (not part of build)
+*.py
+nasa_summary.txt
+
+# Development test scripts
+debug_requests.sh
+test_crud.sh
+test_roundrobin.sql
+test_htmx_bug.c
+
+# Generated documentation (keep docs/ and examples/ source)
+analysis.md
+NASA_COMPLIANCE_REPORT.md
+SECURITY_ANALYSIS.md
+SECURITY_ISSUES_QUICK_FIX.md
+SECURITY_AUDIT_INDEX.md
+SECURITY_SCORECARD.txt
+SECURITY_SUMMARY.txt
+ENCRYPTION_EXAMPLE.md
+ENCRYPTION_IMPLEMENTATION.md
+ENCRYPTION_QUICKSTART.md
+THREAD_SAFETY_AUDIT_REPORT.md
+THREAD_SAFETY_AUDIT_FINAL.md
+THREAD_SAFETY_SUMMARY.md
+HTMX_HEADER_AUDIT.md
+FEED_SCHEDULER_INTEGRATION.md
+FEED_SCHEDULER_SUMMARY.md
+QUICKSTART_FEED_SCHEDULER.md
+OPEN_SOURCE_READINESS.md
+RELEASE_CHECKLIST.md
+
+# Keep these documentation files:
+# - README.md (user-facing)
+# - API.md (API reference)
+# - LICENSE (legal)
+# - CLAUDE.md (project instructions)
+# - docs/ (reference documentation)
+# - examples/ (example code)
