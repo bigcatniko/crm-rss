@@ -90,7 +90,7 @@ Generate one with: `openssl rand -base64 32`
 - Multi-threaded by default (configurable via --threads or --single-threaded flags)
 - Session persistence to database (survives restarts)
 - Argon2id password hashing via libsodium
-- Database encryption via Argon2id key derivation (when LIFECRM_DB_KEY set)
+- Sensitive field encryption (email, etc.) when LIFECRM_DB_KEY is set
 - CSRF protection on all mutating requests
 - Rate limiting for DoS protection
 
